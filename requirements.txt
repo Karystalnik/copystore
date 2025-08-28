@@ -1,0 +1,5 @@
+# Python dependencies
+# Add your packages here, one per line, preferably pinned with versions
+
+# Example:
+# requests==2.32.3
